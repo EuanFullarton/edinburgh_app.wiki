@@ -1,0 +1,2 @@
+Edinburgh educational App: Developed and tested an educational App using JavaScript. This App describes the history of Edinburgh and displays a map that shows the historical and tourist attractions to visit in Edinburgh. User can view the list of places along with a brief description and location on the city map and also add it to a favorite list if they want to visit the same. Carried out thorough testing of the App by writing all possible test scenarios, cases and scripts to ensure that the App meets high quality standard
+![](desktop/edinb-hist)
